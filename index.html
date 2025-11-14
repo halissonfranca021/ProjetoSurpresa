@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa História</title>
+    <link rel="stylesheet" href="stayle.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <h1>Nossa História 💕</h1>
+        <p>Um pedacinho do que vivemos juntos</p>
+        <button onclick="scrollToTimeline()">Ver nossa história</button>
+    </header>
+
+    <section id="timeline" class="timeline">
+
+        <div class="item left">
+            <h2>📍 Como tudo começou</h2>
+            <p>Tudo começou como um passatempo. Eu não fazia ideia do que aquela noite significaria… mas ela acabou
+                mudando minha vida.</p>
+            <img id="img" src="img/inicio.jpeg" class="zoomable">
+        </div>
+
+        <div class="item right">
+            <h2>💌 Primeiro encontro</h2>
+            <p>Conte como foi, o que sentiram, o momento especial…</p>
+            <img src="img/foto2.jpg" class="zoomable">
+        </div>
+
+        <div class="item left">
+            <h2>❤️ O momento que percebi que te amava</h2>
+            <p>Descreva com carinho.</p>
+            <img src="img/foto3.jpg" class="zoomable">
+        </div>
+
+        <div class="item right">
+            <h2>🎉 Momentos inesquecíveis</h2>
+            <p>Foto especial + descrição.</p>
+            <img src="img/foto4.jpg" class="zoomable">
+        </div>
+
+    </section>
+
+    <section class="final">
+        <h2>💘 Obrigada por fazer parte da minha vida</h2>
+        <p>Coloque aqui uma mensagem final, promessa, ou algo pessoal.</p>
+        <button onclick="showSurprise()">Clique para ver a surpresa 💝</button>
+
+        <div id="surprise" class="hidden">
+            <h3>🎁 Surpresa especial</h3>
+            <p>Aqui você coloca uma frase, poema, vídeo ou link especial.</p>
+        </div>
+    </section>
+
+    <!-- MODAL (DEVE FICAR AQUI FORA) -->
+    <div id="modal" class="modal">
+        <img id="modal-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
